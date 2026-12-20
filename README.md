@@ -161,32 +161,32 @@ We release the Driving LLM's and the Fluency Expert's LoRA weights, fine-tuned o
     <tr>
       <td>Llama-3-8B-Instruct</td>
       <td align="left">Driving LLM</td>
-      <td><a href="https://github.com/Amaia-CARDIEL/DRIV_EX/releases/download/v1.0.0/Driving_LLM_Llama-3-8B-Instruct.tar.gz">link (to come)</a></td>
+      <td><a href="https://github.com/Amaia-CARDIEL/DRIV_EX/releases/download/v1.0.0/Driving_LLM_Llama-3-8B-Instruct.tar.gz">link</a></td>
     </tr>
     <tr>
       <td></td>
       <td align="left">Fluency Expert</td>
-      <td><a href="https://github.com/Amaia-CARDIEL/DRIV_EX/releases/download/v1.0.0/Fluency_expert_Llama-3-8B-Instruct.tar.gz">link (to come)</a></td>
+      <td><a href="https://github.com/Amaia-CARDIEL/DRIV_EX/releases/download/v1.0.0/Fluency_expert_Llama-3-8B-Instruct.tar.gz">link</a></td>
     </tr>
     <tr>
       <td>Mistral-7B-Instruct</td>
       <td align="left">Driving LLM</td>
-      <td><a href="https://github.com/Amaia-CARDIEL/DRIV_EX/releases/download/v1.0.0/Driving_LLM_Mistral-7B-Instruct.tar.gz">link (to come)</a></td>
+      <td><a href="https://github.com/Amaia-CARDIEL/DRIV_EX/releases/download/v1.0.0/Driving_LLM_Mistral-7B-Instruct.tar.gz">link</a></td>
     </tr>
     <tr>
       <td></td>
       <td align="left">Fluency Expert</td>
-      <td><a href="https://github.com/Amaia-CARDIEL/DRIV_EX/releases/download/v1.0.0/Fluency_expert_Mistral-7B-Instruct.tar.gz">link (to come)</a></td>
+      <td><a href="https://github.com/Amaia-CARDIEL/DRIV_EX/releases/download/v1.0.0/Fluency_expert_Mistral-7B-Instruct.tar.gz">link</a></td>
     </tr>
     <tr>
       <td>Qwen2.5-7B-Instruct</td>
       <td align="left">Driving LLM</td>
-      <td><a href="https://github.com/Amaia-CARDIEL/DRIV_EX/releases/download/v1.0.0/Driving_LLM_Qwen2.5-7B-Instruct.tar.gz">link (to come)</a></td>
+      <td><a href="https://github.com/Amaia-CARDIEL/DRIV_EX/releases/download/v1.0.0/Driving_LLM_Qwen2.5-7B-Instruct.tar.gz">link</a></td>
     </tr>
     <tr>
       <td></td>
       <td align="left">Fluency Expert</td>
-      <td><a href="https://github.com/Amaia-CARDIEL/DRIV_EX/releases/download/v1.0.0/Fluency_expert_Qwen2.5-7B-Instruct.tar.gz">link (to come)</a></td>
+      <td><a href="https://github.com/Amaia-CARDIEL/DRIV_EX/releases/download/v1.0.0/Fluency_expert_Qwen2.5-7B-Instruct.tar.gz">link</a></td>
     </tr>
   </tbody>
 </table>

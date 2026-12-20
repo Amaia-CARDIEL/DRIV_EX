@@ -62,3 +62,6 @@ build/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Script for ckpts release
+release_ckpts.sh
